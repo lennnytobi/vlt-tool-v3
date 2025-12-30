@@ -1,0 +1,12 @@
+typer[all]
+requests
+tenacity
+pydantic
+pyyaml
+openpyxl
+textual
+datasette
+fastapi
+uvicorn[standard]
+jinja2
+python-multipart

@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlmodel
+alembic
+pytest
+httpx
+pandas
+python-multipart
+openpyxl
+shapely
+pyproj
+requests

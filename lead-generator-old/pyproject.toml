@@ -1,0 +1,24 @@
+[project]
+name = "leadgen"
+version = "0.1.0"
+description = "Lead generation pipeline for collecting business leads from OffeneRegister and OSM."
+authors = [
+    {name = "Antigravity", email = "antigravity@google.com"},
+]
+dependencies = [
+    "typer[all]",
+    "requests",
+    "tenacity",
+    "pydantic",
+    "pyyaml",
+    "openpyxl",
+]
+requires-python = ">=3.9"
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["leadgen*"]

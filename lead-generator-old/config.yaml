@@ -1,0 +1,49 @@
+database:
+  path: "leads.db"
+
+offreg:
+  base_url: "https://db.offeneregister.de/openregister.json"
+  batch_size: 1000
+  user_agent: "LeadGenBot/1.0 (internal; research)"
+
+overpass:
+  endpoints:
+    - "https://overpass-api.de/api/interpreter"
+    - "https://lz4.overpass-api.de/api/interpreter"
+  tile_mode: "medium"        # narrow|medium|broad
+  tile_sizes:
+    medium:
+      lat: 0.18
+      lon: 0.29
+    narrow:
+      lat: 0.09
+      lon: 0.14
+    broad:
+      lat: 0.225
+      lon: 0.36
+  min_tile_lat_deg: 0.0225
+  min_tile_lon_deg: 0.036
+  max_depth: 6
+  timeout_hint_sec: 60
+  max_retries: 5
+  min_success_delay_sec: 1.5
+  success_delay_factor: 0.3
+  user_agent: "LeadGenBot/1.0 (internal; research)"
+
+nominatim:
+  provider: "nominatim_public"   # or nominatim_local
+  base_url: "https://nominatim.openstreetmap.org/search"
+  concurrency: 1
+  requests_per_second: 1.0
+  min_delay_sec: 1.1
+  max_attempts: 8
+  user_agent: "LeadGenBot/1.0 (internal; research)"
+
+osm_query:
+  require_name: true
+  tags:
+    industrial: true
+    office: true
+    shop_regex: "supermarket|wholesale|doityourself|trade"
+  include_contact_tags: true
+  include_addr_tags: true
